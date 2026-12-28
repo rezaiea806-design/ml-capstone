@@ -1,0 +1,8 @@
+USE ml_capstone;
+SHOW TABLES;
+CREATE TABLE IF NOT EXISTS reviews (
+  id INT NOT NULL AUTO_INCREMENT,
+  `text` TEXT NOT NULL,
+  sentiment VARCHAR(10) NOT NULL,
+  PRIMARY KEY (id)
+);

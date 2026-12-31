@@ -185,9 +185,8 @@ K-Means clustering was also used to explore different groups of active customers
 
 Overall, this phase demonstrated how data analysis, SQL, supervised machine learning, and unsupervised learning can be combined to better understand customer behavior and support data-driven business decisions.
 
-<span style="color: #8B5CF6;">
-Phase 2: IMDB Movie Review Sentiment Analysis
-</span>
+# Phase 2: IMDB Movie Review Sentiment Analysis
+
 ## 1. Project Overview
 
 The objective of this phase was to develop and evaluate deep learning models for sentiment classification using the IMDB Movie Reviews dataset.
